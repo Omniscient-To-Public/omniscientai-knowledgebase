@@ -18,7 +18,7 @@ Useful non-sensitive information includes:
 - The business measures that would indicate improvement
 
 Sensitive credentials, private records, and confidential customer data should not be submitted through the
-public website voice demo.
+public website.
 
 ## Does Omniscient AI offer fixed pricing?
 
