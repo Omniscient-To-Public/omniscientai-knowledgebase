@@ -1,7 +1,7 @@
 # Omniscient AI public knowledge base
 
-Approved public information about Omniscient AI, the Atlas AI Platform, and Nexus by Atlas. The Atlas
-voice agent on [omniscient.to](https://omniscient.to) answers visitors' questions from this information.
+Approved public information about Omniscient AI, the Atlas AI Platform, and Nexus by Atlas, kept as the reference
+for what Omniscient AI says about itself in public.
 
 ## Contents
 
